@@ -1,0 +1,13 @@
+.vs/
+x64/
+Debug/
+Release/
+build/
+packages/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.idb
